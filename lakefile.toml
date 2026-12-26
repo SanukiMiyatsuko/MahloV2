@@ -1,0 +1,7 @@
+name = "MahloV2"
+version = "0.1.0"
+defaultTargets = ["MahloV2"]
+
+[[lean_lib]]
+name = "MahloV2"
+globs = ["MahloV2.+"]
